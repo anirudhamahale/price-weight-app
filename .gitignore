@@ -4,5 +4,3 @@ dist/
 web-build/
 *.log
 .DS_Store
-ios/
-android/
