@@ -16,7 +16,11 @@
       "expo-asset"
     ],
     "android": {
-      "package": "com.cmhelplinegoa.priceweightcalc"
+      "package": "com.cmhelplinegoa.priceweightcalc",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2563EB"
+      }
     },
     "ios": {
       "bundleIdentifier": "com.cmhelplinegoa.priceweightcalc"
