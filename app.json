@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Price Calculator",
+    "slug": "price-weight-calc",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "priceweightcalc",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-asset"
+    ],
+    "android": {
+      "package": "com.cmhelplinegoa.priceweightcalc"
+    },
+    "ios": {
+      "bundleIdentifier": "com.cmhelplinegoa.priceweightcalc"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "3b6c52c3-6916-401e-9f2e-8d04e622c4c8"
+      }
+    },
+    "owner": "anirudhamahale"
+  }
+}
